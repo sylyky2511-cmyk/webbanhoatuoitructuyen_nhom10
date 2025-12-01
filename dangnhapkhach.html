@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng Nhập Khách Hàng - FLORA FLOWER</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex items-center justify-center min-h-screen bg-gradient-to-br from-blue-200 via-blue-400 to-blue-600">
+  <div class="bg-white rounded-2xl shadow-lg p-8 w-full max-w-md">
+    <h2 class="text-2xl font-bold text-center text-blue-600 mb-2">🌸 FLORA FLOWER</h2>
+    <p class="text-gray-500 text-center mb-6">Đăng nhập để xem & đặt hàng</p>
+
+    <form action="xulidangnhapkhach.php" method="POST">
+      <input type="hidden" name="vai_tro" value="user">
+
+      <div class="mb-4">
+        <label class="block text-gray-700 font-medium mb-2">Email hoặc Tên đăng nhập</label>
+        <input type="text" name="username" required
+               placeholder="vd: khach@flower.vn"
+               class="w-full border-2 border-blue-400 rounded-lg px-3 py-2 focus:outline-none focus:border-blue-600">
+      </div>
+
+      <div class="mb-6">
+        <label class="block text-gray-700 font-medium mb-2">Mật khẩu</label>
+        <input type="password" name="password" required
+               placeholder="Nhập mật khẩu..."
+               class="w-full border-2 border-blue-400 rounded-lg px-3 py-2 focus:outline-none focus:border-blue-600">
+      </div>
+
+      <button type="submit"
+              class="w-full bg-blue-600 text-white font-semibold py-3 rounded-lg hover:bg-blue-700 transition">
+        Đăng nhập Khách hàng
+      </button>
+    </form>
+
+    <!--  Thêm phần Đăng ký -->
+    <div class="text-center mt-6">
+      <p class="text-gray-600">Chưa có tài khoản?</p>
+      <a href="dangkykhach.html"
+         class="inline-block mt-2 px-5 py-2 bg-green-500 text-white font-semibold rounded-lg hover:bg-green-600 transition">
+         Đăng ký ngay
+      </a>
+    </div>
+
+    <!-- (Tuỳ chọn) Quên mật khẩu -->
+    <div class="text-center mt-4">
+      <a href="#" class="text-sm text-blue-600 hover:underline">Quên mật khẩu?</a>
+    </div>
+  </div>
+</body>
+</html>
